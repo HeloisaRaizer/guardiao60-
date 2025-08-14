@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardião Digital 60+ | Proteção contra golpes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#1e40af',
+                        accent: '#10b981',
+                        danger: '#ef4444',
+                        warning: '#f59e0b',
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .chatbot-message {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .emergency-pulse {
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+        .pt-10, .px-4{
+            color: black;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-shield-alt text-3xl text-primary"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Guardião Digital <span class="text-secondary">60+</span></h1>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#features" class="text-gray-700 hover:text-primary transition">Recursos</a>
+                <a href="#protection" class="text-gray-700 hover:text-primary transition">Proteção</a>
+                <a href="#education" class="text-gray-700 hover:text-primary transition">Educação</a>
+                <a href="#about" class="text-gray-700 hover:text-primary transition">Sobre</a>
+            </nav>
+            <button class="md:hidden text-gray-700">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-16">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h2 class="text-4xl font-bold mb-4">Proteção inteligente contra golpes digitais</h2>
+                <p class="text-xl mb-6">Nosso sistema utiliza inteligência artificial para proteger idosos contra fraudes online em tempo real.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <button class="bg-accent hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition transform hover:scale-105">
+                        <i class="fas fa-download mr-2"></i> Baixar App
+                    </button>
+                    <button class="bg-white hover:bg-gray-100 text-primary font-bold py-3 px-6 rounded-lg transition transform hover:scale-105">
+                        <i class="fas fa-play-circle mr-2"></i> Ver Vídeo
+                    </button>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-72 h-96 bg-white rounded-2xl shadow-xl overflow-hidden">
+                    <div class="absolute top-0 left-0 right-0 bg-gray-200 h-8 flex items-center px-3">
+                        <div class="w-3 h-3 rounded-full bg-red-500 mr-2"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500 mr-2"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                    </div>
+                    <div class="pt-10 px-4">
+                        <div class="bg-red-100 border-l-4 border-red-500 p-3 mb-4 rounded">
+                            <div class="flex items-center">
+                                <i class="fas fa-exclamation-triangle text-red-500 mr-2"></i>
+                                <strong class="text-sm">ALERTA DE GOLPE</strong>
+                            </div>
+                            <p class="text-xs mt-1">Mensagem suspeita detectada: "Seu neto precisa de dinheiro urgente!"</p>
+                        </div>
+                        <div class="bg-blue-50 p-3 mb-4 rounded-lg">
+                            <p class="text-sm">Olá Maria! Detectamos uma possível tentativa de golpe no seu WhatsApp.</p>
+                        </div>
+                        <div class="bg-gray-100 p-3 mb-4 rounded-lg">
+                            <p class="text-sm">Você reconhece este contato? +55 11 98765-4321</p>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button class="bg-red-500 text-white text-xs py-1 px-3 rounded-full" style="color: white;">Bloquear</button>
+                            <button class="bg-primary text-white text-xs py-1 px-3 rounded-full" style="color: white;">É seguro</button>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-0 left-0 right-0 bg-primary h-12 flex items-center justify-around text-white">
+                        <i class="fas fa-home"></i>
+                        <i class="fas fa-shield-alt"></i>
+                        <i class="fas fa-bell"></i>
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Como o Guardião Digital 60+ protege você</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-comment-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Análise de Mensagens</h3>
+                    <p class="text-gray-600">Monitoramos SMS, WhatsApp e e-mails em busca de padrões de golpes conhecidos usando Inteligência Artificial.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Radar de Golpes</h3>
+                    <p class="text-gray-600">Identificamos clusters de golpes por região e alertamos sobre ameaças emergentes na sua localidade.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Chatbot Educador</h3>
+                    <p class="text-gray-600">Nosso assistente virtual ensina segurança digital de forma simples e personalizada para seu nível de conhecimento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Section -->
+    <section id="protection" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">Proteção Ativa contra Golpes</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-2 rounded-full mr-4">
+                                <i class="fas fa-bell"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Alertas Instantâneos</h4>
+                                <p class="text-gray-600">Receba notificações imediatas quando detectarmos mensagens suspeitas ou tentativas de golpe.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-2 rounded-full mr-4">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Monitoramento Familiar</h4>
+                                <p class="text-gray-600">Seus familiares recebem alertas quando atividades suspeitas são detectadas na sua conta.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-2 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Geolocalização de Golpes</h4>
+                                <p class="text-gray-600">Saiba quais golpes estão ocorrendo na sua região e como se proteger deles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <div class="bg-white p-6 rounded-xl shadow-lg">
+                            <h3 class="text-xl font-bold mb-4 text-center text-gray-800">Simulador de Detecção de Golpes</h3>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Digite uma mensagem suspeita:</label>
+                                <textarea id="scamText" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" rows="4" placeholder="Ex: Parabéns! Você ganhou um prêmio de R$ 50.000..."></textarea>
+                            </div>
+                            <button onclick="analyzeScam()" class="w-full bg-primary hover:bg-secondary text-white font-bold py-3 px-4 rounded-lg transition">
+                                Analisar Mensagem
+                            </button>
+                            <div id="scamResult" class="mt-4 hidden">
+                                <div class="p-4 rounded-lg">
+                                    <h4 class="font-bold mb-2">Resultado da Análise:</h4>
+                                    <p id="resultText" class="text-sm"></p>
+                                    <div class="mt-3 flex items-center">
+                                        <span id="riskLevel" class="px-3 py-1 rounded-full text-xs font-bold"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Educação Digital para Idosos</h2>
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-8 lg:mb-0">
+                    <div class="bg-gray-50 rounded-xl p-6 shadow-md">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Chatbot Educador</h3>
+                        <div id="chatbotContainer" class="h-96 overflow-y-auto mb-4 space-y-3">
+                            <!-- Chatbot messages will appear here -->
+                            <div class="chatbot-message bg-blue-50 p-3 rounded-lg max-w-xs">
+                                <p>Olá! Eu sou o Edu, seu assistente de segurança digital. Como posso te ajudar hoje?</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <input type="text" id="chatbotInput" placeholder="Digite sua pergunta..." class="flex-grow p-3 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                            <button onclick="sendChatbotMessage()" class="bg-primary hover:bg-secondary text-white px-4 rounded-r-lg">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <div class="mt-3 grid grid-cols-2 gap-2">
+                            <button onclick="quickQuestion('Como identificar um golpe?')" class="text-xs bg-gray-100 hover:bg-gray-200 p-2 rounded">Identificar golpes</button>
+                            <button onclick="quickQuestion('O que é phishing?')" class="text-xs bg-gray-100 hover:bg-gray-200 p-2 rounded">O que é phishing?</button>
+                            <button onclick="quickQuestion('Como bloquear spam?')" class="text-xs bg-gray-100 hover:bg-gray-200 p-2 rounded">Bloquear spam</button>
+                            <button onclick="quickQuestion('Dicas de senhas seguras')" class="text-xs bg-gray-100 hover:bg-gray-200 p-2 rounded">Senhas seguras</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 lg:pl-12">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">Aprendizado Gamificado</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-accent text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Missões Diárias</h4>
+                                <p class="text-gray-600">Complete pequenas tarefas para aprender sobre segurança digital e ganhe medalhas.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-accent text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Sistema de Recompensas</h4>
+                                <p class="text-gray-600">Acumule pontos ao aprender sobre novos golpes e como se proteger.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-accent text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Comunidade Segura</h4>
+                                <p class="text-gray-600">Conecte-se com outros usuários para compartilhar experiências e dicas de proteção.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 bg-yellow-50 border-l-4 border-yellow-500 p-4 rounded">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-lightbulb text-yellow-500 text-2xl"></i>
+                            </div>
+                            <div class="ml-3">
+                                <h4 class="text-lg font-bold text-gray-800">Dica do Dia</h4>
+                                <p class="text-gray-600">Nunca compartilhe senhas ou dados bancários por telefone, mesmo que a pessoa diga ser de uma empresa conhecida.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Section -->
+    <section class="py-16 bg-gradient-to-r from-danger to-red-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Botão de Emergência</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Em caso de suspeita de golpe ou fraude, acione o botão de emergência para alertar seus contatos de confiança imediatamente.</p>
+            <button id="emergencyBtn" class="emergency-pulse bg-white text-danger font-bold py-6 px-6 rounded-full text-2xl shadow-xl hover:bg-gray-100 transition">
+                <i class="fas fa-bell"></i> EMERGÊNCIA
+            </button>
+            <div id="emergencyAlert" class="hidden mt-6 bg-white text-danger p-4 rounded-lg max-w-md mx-auto shadow-lg">
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-check-circle text-2xl mr-2"></i>
+                    <p class="font-bold">Seus contatos de emergência foram alertados!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800">Sobre o Projeto</h2>
+                <p class="text-xl text-gray-600 mt-2 max-w-3xl mx-auto">Uma solução inovadora para proteger idosos contra golpes digitais, alinhada aos Objetivos de Desenvolvimento Sustentável da ONU.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800">ODS 10 - Redução das Desigualdades</h3>
+                    <p class="text-gray-600 mb-4">Nosso projeto promove a inclusão digital da terceira idade, reduzindo a vulnerabilidade deste grupo aos crimes digitais.</p>
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <p class="text-sm text-gray-700">"Empoderar e promover a inclusão social, econômica e política de todos, independentemente da idade."</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800">ODS 16 - Paz e Justiça</h3>
+                    <p class="text-gray-600 mb-4">Combater a criminalidade digital contra idosos contribui para sociedades mais justas e pacíficas.</p>
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <p class="text-sm text-gray-700">"Reduzir significativamente todas as formas de violência e as taxas de mortalidade relacionada."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 bg-white p-6 rounded-xl shadow-md">
+                <h3 class="text-xl font-bold mb-4 text-center text-gray-800">Tecnologias Utilizadas</h3>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-brain text-4xl text-primary mb-2"></i>
+                        <span class="text-sm font-medium">Processamento de Linguagem Natural</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-project-diagram text-4xl text-primary mb-2"></i>
+                        <span class="text-sm font-medium">K-means Clustering</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-robot text-4xl text-primary mb-2"></i>
+                        <span class="text-sm font-medium">Chatbot com IA</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-map-marked-alt text-4xl text-primary mb-2"></i>
+                        <span class="text-sm font-medium">Geolocalização</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Guardião Digital 60+</h3>
+                    <p class="text-gray-400">Proteção inteligente contra golpes digitais para a terceira idade.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Baixar App</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Tutorial</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Perguntas Frequentes</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Recursos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Central de Ajuda</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Glossário Digital</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Mapa de Golpes</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">0800 123 4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">contato@guardiao60.com.br</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">São Paulo, Brasil</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 Guardião Digital 60+. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Help Button -->
+    <div class="fixed bottom-6 right-6">
+        <button id="helpBtn" class="bg-primary hover:bg-secondary text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition transform hover:scale-110">
+            <i class="fas fa-question text-2xl"></i>
+        </button>
+    </div>
+
+    <script>
+        // Scam analyzer functionality
+        function analyzeScam() {
+            const text = document.getElementById('scamText').value.toLowerCase();
+            const resultDiv = document.getElementById('scamResult');
+            const resultText = document.getElementById('resultText');
+            const riskLevel = document.getElementById('riskLevel');
+            
+            // Common scam phrases
+            const scamPhrases = [
+                'ganhou um prêmio', 'herança', 'depósito urgente', 'precisa de dinheiro', 
+                'conta bloqueada', 'dados bancários', 'atualizar cadastro', 'oferta exclusiva',
+                'limite de tempo', 'clique no link', 'transferência bancária', 'boleto vencido',
+                'problema com sua conta', 'neto precisando', 'parente acidentado'
+            ];
+            
+            let scamScore = 0;
+            let detectedScams = [];
+            
+            scamPhrases.forEach(phrase => {
+                if (text.includes(phrase)) {
+                    scamScore++;
+                    detectedScams.push(phrase);
+                }
+            });
+            
+            if (scamScore > 0) {
+                resultDiv.className = 'mt-4 bg-red-50 border-l-4 border-red-500 p-4 rounded-lg';
+                resultText.innerHTML = `Detectamos ${scamScore} indício(s) de golpe na mensagem:<br><br>${detectedScams.map(scam => `• ${scam}`).join('<br>')}`;
+                
+                if (scamScore > 3) {
+                    riskLevel.className = 'px-3 py-1 rounded-full text-xs font-bold bg-red-500 text-white';
+                    riskLevel.textContent = 'ALTO RISCO';
+                } else if (scamScore > 1) {
+                    riskLevel.className = 'px-3 py-1 rounded-full text-xs font-bold bg-yellow-500 text-white';
+                    riskLevel.textContent = 'RISCO MODERADO';
+                } else {
+                    riskLevel.className = 'px-3 py-1 rounded-full text-xs font-bold bg-blue-500 text-white';
+                    riskLevel.textContent = 'RISCO BAIXO';
+                }
+            } else {
+                resultDiv.className = 'mt-4 bg-green-50 border-l-4 border-green-500 p-4 rounded-lg';
+                resultText.textContent = 'Nenhum padrão de golpe foi detectado nesta mensagem.';
+                riskLevel.className = 'px-3 py-1 rounded-full text-xs font-bold bg-green-500 text-white';
+                riskLevel.textContent = 'SEM RISCO';
+            }
+            
+            resultDiv.classList.remove('hidden');
+        }
+        
+        // Chatbot functionality
+        const chatbotResponses = {
+            'como identificar um golpe?': 'Golpes geralmente pedem informações pessoais, dinheiro urgente ou prometem prêmios. Desconfie de mensagens não solicitadas e sempre verifique com familiares antes de agir.',
+            'o que é phishing?': 'Phishing é quando criminosos tentam enganar você para obter informações como senhas ou dados bancários, geralmente através de e-mails ou mensagens falsas que parecem ser de empresas confiáveis.',
+            'como bloquear spam?': 'No WhatsApp, toque no contato > Mais opções > Bloquear. Em SMS, pressione a mensagem e procure a opção "Bloquear". No e-mail, marque como spam.',
+            'dicas de senhas seguras': 'Use senhas com letras, números e símbolos (ex: Casa@2023). Não use dados pessoais. Troque regularmente e não repita a mesma senha em vários sites.',
+            'oi': 'Olá! Eu sou o Edu, seu assistente de segurança digital. Posso te ajudar com dúvidas sobre golpes, segurança na internet e proteção de dados. O que você gostaria de saber?',
+            'olá': 'Olá! Eu sou o Edu, seu assistente de segurança digital. Posso te ajudar com dúvidas sobre golpes, segurança na internet e proteção de dados. O que você gostaria de saber?',
+            'ajuda': 'Claro! Posso te explicar sobre tipos de golpes, como se proteger, configurar seu celular para mais segurança e muito mais. Qual sua dúvida?'
+        };
+        
+        function sendChatbotMessage() {
+            const input = document.getElementById('chatbotInput');
+            const message = input.value.trim().toLowerCase();
+            
+            if (message === '') return;
+            
+            // Add user message
+            addChatbotMessage(message, 'user');
+            input.value = '';
+            
+            // Bot response
+            setTimeout(() => {
+                let response = 'Desculpe, não entendi. Você pode reformular a pergunta? Ou tentar perguntar sobre: "Como identificar um golpe?", "O que é phishing?" ou "Dicas de senhas seguras".';
+                
+                for (const [key, value] of Object.entries(chatbotResponses)) {
+                    if (message.includes(key)) {
+                        response = value;
+                        break;
+                    }
+                }
+                
+                addChatbotMessage(response, 'bot');
+            }, 1000);
+        }
+        
+        function quickQuestion(question) {
+            document.getElementById('chatbotInput').value = question;
+            sendChatbotMessage();
+        }
+        
+        function addChatbotMessage(text, sender) {
+            const container = document.getElementById('chatbotContainer');
+            const messageDiv = document.createElement('div');
+            
+            if (sender === 'user') {
+                messageDiv.className = 'chatbot-message bg-primary text-white p-3 rounded-lg max-w-xs ml-auto';
+            } else {
+                messageDiv.className = 'chatbot-message bg-blue-50 p-3 rounded-lg max-w-xs';
+            }
+            
+            messageDiv.innerHTML = `<p>${text}</p>`;
+            container.appendChild(messageDiv);
+            container.scrollTop = container.scrollHeight;
+        }
+        
+        // Emergency button functionality
+        document.getElementById('emergencyBtn').addEventListener('click', function() {
+            const alertDiv = document.getElementById('emergencyAlert');
+            this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> ENVIANDO...';
+            this.classList.remove('emergency-pulse');
+            
+            setTimeout(() => {
+                this.innerHTML = '<i class="fas fa-check"></i> ENVIADO!';
+                alertDiv.classList.remove('hidden');
+                
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-bell"></i> EMERGÊNCIA';
+                    this.classList.add('emergency-pulse');
+                }, 3000);
+            }, 2000);
+        });
+        
+        // Help button functionality
+        document.getElementById('helpBtn').addEventListener('click', function() {
+            window.scrollTo({
+                top: document.getElementById('education').offsetTop - 20,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Allow pressing Enter in chatbot input
+        document.getElementById('chatbotInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendChatbotMessage();
+            }
+        });
+    </script>
+</body>
+</html>
